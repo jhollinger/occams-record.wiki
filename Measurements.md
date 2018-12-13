@@ -18,9 +18,9 @@ These measurements were made against Active Record 5.2. You may run them yoursel
       298% improvement
 
     has_many
-      ActiveRecord 2.4681581 sec
-      OccamsRecord 0.23467753 sec
-      952% improvement
+      ActiveRecord 2.48180171 sec
+      OccamsRecord 0.18858107 sec
+      1216% improvement
 
     OccamsRecord Memory Test
 
