@@ -1,4 +1,4 @@
-These measurements were made against Active Record 5.2. You may run them yourself by cloning this report and running `bundle exec rake bench`.
+These measurements were made against Active Record 5.2. You may run them yourself by cloning this repo and running `bundle exec rake bench`.
 
     OccamsRecord Speed Test
 
