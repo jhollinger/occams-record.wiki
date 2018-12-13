@@ -1,18 +1,45 @@
-These measurements were taken using real-world code & data. Memory measurements were taken using the `memory_profiler` gem, and time measurements using `benchmark` from the Ruby stdlib.
+These measurements were made against Active Record 5.2. You may run them yourself by cloning this report and running `bundle exec rake bench`.
 
-You can take your own measurements (time only) using `bundle exec rake bench`.
+    OccamsRecord Speed Test
 
-### Scenario 1
-Loading 1k records + ~5k eager loaded
-* ActiveRecord: 20MB, 2.1s
-* OccamsRecord: 7MB, 0.6s
+    simple query
+      ActiveRecord 1.03989845 sec
+      OccamsRecord 0.23857913 sec
+      336% improvement
 
-### Scenario 2
-Loading 1k records + ~15k eager loaded
-* ActiveRecord: 98MB, 11s
-* OccamsRecord: 22MB, 3.5s
+    belongs_to (many to one)
+      ActiveRecord 2.03903914 sec
+      OccamsRecord 0.36090831 sec
+      465% improvement
 
-### Scenario 3
-Loading 1k records + ~15k eager loaded, converting all rows to Hashes to force type-conversion on all values
-* ActiveRecord: 355MB, 39s
-* OccamsRecord: 79MB, 9s
+    belongs_to (one to one)
+      ActiveRecord 4.11567396 sec
+      OccamsRecord 1.03515957 sec
+      298% improvement
+
+    has_many
+      ActiveRecord 2.4681581 sec
+      OccamsRecord 0.23467753 sec
+      952% improvement
+
+    OccamsRecord Memory Test
+
+    simple query
+      ActiveRecord 146730896 bytes
+      OccamsRecord 41909064 bytes
+      250% improvement
+
+    belongs_to (many to one)
+      ActiveRecord 199358904 bytes
+      OccamsRecord 45962808 bytes
+      334% improvement
+
+    belongs_to (one to one)
+      ActiveRecord 374657304 bytes
+      OccamsRecord 119851299 bytes
+      213% improvement
+
+    has_many
+      ActiveRecord 181339440 bytes
+      OccamsRecord 34089984 bytes
+      432% improvement
