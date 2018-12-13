@@ -1,5 +1,7 @@
 These measurements were taken using real-world code & data. Memory measurements were taken using the `memory_profiler` gem, and time measurements using `benchmark` from the Ruby stdlib.
 
+You can take your own measurements (time only) using `bundle exec rake bench`.
+
 ### Scenario 1
 Loading 1k records + ~5k eager loaded
 * ActiveRecord: 20MB, 2.1s
