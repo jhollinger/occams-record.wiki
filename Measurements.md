@@ -2,7 +2,7 @@ These measurements were made against Active Record 5.2 using an in-memory sqlite
 
 Before running make sure you have run `bundle install`. This requires the Sqlite3 headers (`apt-get install libsqlite3-dev` on Ubuntu).
 
-    OccamsRecord Speed Test
+### Speed Test
 
     simple query
       ActiveRecord 1.03989845 sec
@@ -24,7 +24,7 @@ Before running make sure you have run `bundle install`. This requires the Sqlite
       OccamsRecord 0.18858107 sec
       1216% improvement
 
-    OccamsRecord Memory Test
+### Memory Test
 
     simple query
       ActiveRecord 146730896 bytes
